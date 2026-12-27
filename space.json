@@ -1,0 +1,8 @@
+{
+  "description": "爬山户外主题的中文 app：找同城户外搭子，一起越野、徒步、露营、滑雪、跑步、钓鱼、骑行、冲浪、攀岩、瑜伽、羽毛球、摄影、汉服、摩托艇、帆船、烧烤、约饭和萌宠，户外分享动态、活动群聊、城市聊天和城市快闪。",
+  "entry": "client/dist/index.html",
+  "name": "磨坊工作台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "zhong-wen-lv-xing-yue-fan"
+}

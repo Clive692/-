@@ -1,0 +1,251 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798027361527,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798027361527,
+      "tag": "0002_travel_meetup_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798027361527,
+      "tag": "0003_outdoor_share_posts",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1798030159872,
+      "tag": "0004_activity_map_coordinates",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1798030882940,
+      "tag": "0005_activity_details_and_signup_chain",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1798031073467,
+      "tag": "0006_carpool_cars",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1798031762127,
+      "tag": "0007_remove_disclaimer_external_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1798036350499,
+      "tag": "0008_chat_groups_owner",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1798037351270,
+      "tag": "0009_chat_group_hidden",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1798038714457,
+      "tag": "0010_profile_onboarding_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1798038884406,
+      "tag": "0011_profile_photo",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1798043478817,
+      "tag": "0012_route_guide_photos",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1798047240051,
+      "tag": "0013_route_guide_photos_multi",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1798050578261,
+      "tag": "0014_three_avatars_and_shake_presence",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1798051680817,
+      "tag": "0015_friends",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1798054955218,
+      "tag": "0016_restaurant_spot_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1798056807954,
+      "tag": "0017_person_ratings",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1798067948294,
+      "tag": "0018_post_pinned_visibility",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1798068037417,
+      "tag": "0019_post_images_multi",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1798086100461,
+      "tag": "0020_guide_likes_favorites_shares",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1798121500663,
+      "tag": "0021_profile_invisible",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1798121972899,
+      "tag": "0022_saved_places_lists",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1798141071117,
+      "tag": "0023_post_guide_ratings",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "6",
+      "when": 1798143923609,
+      "tag": "0024_profile_cover_photo",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "6",
+      "when": 1798157304644,
+      "tag": "0025_profile_views_membership_interest",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1798157442347,
+      "tag": "0026_user_settings_submissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "6",
+      "when": 1798157953789,
+      "tag": "0027_chat_group_category",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "6",
+      "when": 1798166340091,
+      "tag": "0028_anonymous_user_ids",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "6",
+      "when": 1798169998227,
+      "tag": "0029_backfill_activity_coords",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "6",
+      "when": 1798209775884,
+      "tag": "0030_person_prefs_remark_special_group_hide",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "6",
+      "when": 1798212105668,
+      "tag": "0031_post_video_blob_key",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "6",
+      "when": 1798219535732,
+      "tag": "0032_post_danger_rating",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "6",
+      "when": 1798227257302,
+      "tag": "0033_delete_test_groups",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "6",
+      "when": 1798242250425,
+      "tag": "0034_rename_legacy_zipline_categories_to_skyline",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "6",
+      "when": 1798319466123,
+      "tag": "0035_fix_shakti_yoga_post_category",
+      "breakpoints": true
+    }
+  ]
+}

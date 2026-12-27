@@ -1,0 +1,6 @@
+CREATE TABLE post_images (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  post_id INTEGER NOT NULL,
+  image_blob_key TEXT NOT NULL,
+  sort INTEGER NOT NULL DEFAULT 0
+);

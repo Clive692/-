@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 38px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 42px;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f6f3ff;
+  --surface: #ffffff;
+  --text: #141114;
+  --dim: #6f6a75;
+  --border: #ece7f5;
+  --accent: #ff4d6d;
+  --accent-dark: #e63a5c;
+  --on-accent: #ffffff;
+  --green: #16a34a;
+  --radius: 20px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+
+/* 叠图滑到下一张时主图轻轻弹进来 */
+@keyframes stack-in {
+  from { opacity: 0.55; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+.stack-in { animation: stack-in 0.22s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .stack-in { animation: none; }
+}
+
+/* 城市活动一条条上下循环滚动：轨道内容重复两份，滚到一半正好接上开头 */
+@keyframes ticker-up {
+  to { transform: translateY(-50%); }
+}
+.ticker-track { animation: ticker-up linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+  .ticker-frame { overflow-y: auto; }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+/* 固定浅色：深色模式下注册进去界面变黑（地图顶部按钮全黑、logo 看不见），不再跟随系统变暗 */
+html, body { background: #f6f3ff; }
+
+/* 桌面端：手机外壳居中，两侧留白有底纹，不再是窄列贴在空白里 */
+@media (min-width: 640px) {
+  html, body {
+    background:
+      radial-gradient(ellipse 60% 45% at 18% 12%, rgba(255, 77, 109, 0.10), transparent 70%),
+      radial-gradient(ellipse 55% 40% at 84% 88%, rgba(47, 158, 68, 0.10), transparent 70%),
+      #ece7f5;
+  }
+}
